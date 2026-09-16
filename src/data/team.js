@@ -1,7 +1,7 @@
 export const managementTeam = [
   {
     name: 'Ejike Egbuagu',
-    position: 'Group CEO',
+    position: 'Group Chief Executive Officer',
     paragraph:
       'A lawyer turned banker with over 20 years experience in complex deal structuring and risk-management across multiple sectors including Oil and Gas, Logistics and International Trade. Prior to co-founding Moneda, Ejike worked with Access Bank Plc, International Air Transport Association and Riverlake Group. He is an alumnus of Harvard Business School (PLD), Geneva Business School (MBA), Kent Law School, UK (Law and Business). He is a parton of the African Arts and believer in the African Project.',
     imageData: {
