@@ -73,7 +73,21 @@ function getEditorialFallback(post: WordPressPost, title: string) {
 function getFeaturedImage(post: WordPressPost, title: string) {
   const featured = post?._embedded?.['wp:featuredmedia']?.[0];
 
-  if (!featured?.source_url) return getEditorialFallback(post, title);
+  if (!featured?.source_url) {
+    // WordPress image blocks belong to the body, not featured_media.
+    // Use the first body image before substituting an editorial stock image.
+    const $ = cheerio.load(post?.content?.rendered || '', null, false);
+    const image = $('img[src]').filter((_, element) =>
+      /^https?:\/\//i.test($(element).attr('src') || '')
+    ).first();
+    const src = image.attr('src');
+
+    if (src) {
+      return { src, alt: cleanText(image.attr('alt') || '') || title };
+    }
+
+    return getEditorialFallback(post, title);
+  }
 
   return {
     src:
