@@ -11,7 +11,7 @@ const heroContent = {
   content: {
     heading: 'Our Impact Across Africa',
     paragraph:
-      'We\'re driving transformational change across Africa by empowering SMEs, providing sustainable financing, and delivering world-class solutions. Through strategic investments and partnerships, we bridge key gaps in sectors like agriculture, mining, oil & gas, and the arts—helping local businesses grow and compete globally.',
+      'We\'re driving transformational change across Africa by empowering SMEs, providing sustainable financing, and delivering world-class solutions. Through strategic investments and partnerships, we bridge key gaps across energy, minerals, and construction & critical infrastructure—helping local businesses grow and compete globally.',
   },
 };
 
@@ -27,7 +27,7 @@ function OurImpact() {
     <>
       <MetaTags
         title="Our Impact - Moneda | Bridging Africa's Credit Gap"
-        description="At Moneda, we leverage our deep-rooted expertise in the finance and commodities markets to identify and capitalize on emerging opportunities. We empower our clients to enter new markets confidently by navigating complexities and maximizing returns while minimizing risk."
+        description="At Moneda, we leverage our deep-rooted expertise in finance across energy, minerals, and construction & critical infrastructure to identify and capitalize on emerging opportunities. We empower our clients to enter new markets confidently by navigating complexities and maximizing returns while minimizing risk."
       />
       <Navigation />
       <MobileNavigationHeader />

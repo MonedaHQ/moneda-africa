@@ -38,8 +38,9 @@ function DIHeading() {
         <AnimatedLineHorizontal color="orange" width={30} />
         <p>
           We are dedicated to driving positive change across the sectors we
-          support. By working across energy, mining, construction, and
-          commodities, we help critical SMEs contribute to a more sustainable
+          support. By working across energy, minerals, and construction &amp;
+          critical infrastructure, we help critical SMEs contribute to a more
+          sustainable
           and prosperous future.
           <br />
           <br />

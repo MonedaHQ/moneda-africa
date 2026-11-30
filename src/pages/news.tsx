@@ -37,7 +37,7 @@ function NewsHome({
     <>
       <MetaTags
         title={pageTitle}
-        description="Research, market intelligence and perspectives on African credit, energy, agriculture, mining and the real economy from Moneda Invest Africa."
+        description="Research, market intelligence and perspectives on African credit, energy, minerals, and construction & critical infrastructure, and the real economy from Moneda Invest Africa."
         canonical={canonical}
         image={featuredPost?.imgSrc || '/assets/news.jpg'}
         imageAlt={featuredPost?.imgAlt || 'Moneda Africa insights'}

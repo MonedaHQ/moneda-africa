@@ -24,8 +24,8 @@ function TrackRecord() {
           Since our inception in 2015, we have invested over{' '}
           <span>$200 million</span> alongside our leadership team. This deep
           commitment to our business positions us at the forefront of
-          capitalizing on the transformative shifts reshaping the energy and
-          commodities landscape.
+          capitalizing on the transformative shifts reshaping energy, minerals,
+          and construction &amp; critical infrastructure across Africa.
         </p>
       </div>
     </Section>

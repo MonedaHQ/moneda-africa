@@ -17,7 +17,8 @@ function WWDSection() {
           dynamic finance and commodities landscape. Since our founding in 2015,
           we have rapidly expanded our reach and expertise, establishing
           ourselves as a trusted partner for businesses, institutions, and
-          stakeholders working across the continent&lsquo;s real economy.
+          stakeholders working across the continent&lsquo;s real economy in
+          energy, minerals, and construction &amp; critical infrastructure.
           <br />
           <br />
           This collective expertise empowers us to deliver unparalleled insights

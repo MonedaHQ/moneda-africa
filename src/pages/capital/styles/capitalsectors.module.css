@@ -47,7 +47,7 @@
   max-width: 160rem;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border: 1px solid #ddd9d4;
 }
 
@@ -58,14 +58,9 @@
   background-color: transparent;
 }
 
-/* vertical divider — right border on odd (left column) cards */
-.card:nth-child(odd) {
+/* vertical divider — right border on every card except the last */
+.card:not(:last-child) {
   border-right: 1px solid #ddd9d4;
-}
-
-/* horizontal divider — bottom border on first two cards */
-.card:nth-child(-n + 2) {
-  border-bottom: 1px solid #ddd9d4;
 }
 
 .badge {
@@ -130,15 +125,8 @@
   }
 
   /* single column — every card gets a bottom border except the last */
-  .card:nth-child(odd) {
-    border-right: none;
-  }
-
-  .card:nth-child(-n + 2) {
-    border-bottom: none;
-  }
-
   .card:not(:last-child) {
+    border-right: none;
     border-bottom: 1px solid #ddd9d4;
   }
 }

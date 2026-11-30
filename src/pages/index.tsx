@@ -28,7 +28,7 @@ function Home({ latestPosts }: InferGetStaticPropsType<typeof getStaticProps>) {
     content: {
       heading: 'We Are Not A Bank',
       paragraph:
-        '<p>We are the evolution of <strong>African Credit, </strong>redefining access to financing across the continent.</p><br/><p>Our mission is to support the most important enterprises—critical SMEs—operating in sectors that drive African industrial growth and strengthen local content in Africa. </p>',
+        '<p>We are the evolution of <strong>African Credit, </strong>redefining access to financing across the continent.</p><br/><p>Our mission is to support the most important enterprises—critical SMEs—operating across three sectors that drive African industrial growth—energy, minerals, and construction &amp; critical infrastructure—and strengthen local content in Africa. </p>',
     },
     button: {
       label: 'Partner with Us',

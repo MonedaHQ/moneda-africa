@@ -12,22 +12,16 @@ const sectors = [
     body: 'Upstream, midstream, gas distribution, LNG logistics and power infrastructure. Contracts for Shell, Chevron, NLNG, NPDC, Seplat, and Total. The largest and most active sector in our portfolio.',
   },
   {
-    emoji: '🌾',
+    emoji: '⛏️',
     badge: 'Active',
-    heading: 'Agriculture',
-    body: 'Pre-export trade finance for processors and exporters of cocoa, palm oil, sesame, soya, and grains. Seasonal cycles create repeatable, predictable deal flow year on year.',
+    heading: 'Minerals',
+    body: 'Commodity procurement and supply chain financing for extractive sector contractors in Nigeria, Namibia, South Africa, and the DRC. Off-take agreements with tier-one buyers.',
   },
   {
     emoji: '🏗️',
     badge: 'Active',
-    heading: 'Infrastructure',
+    heading: 'Construction & Critical Infrastructure',
     body: 'Civil and engineering contractors executing government and multilateral-backed projects. Confirmed purchase orders and sovereign payment guarantees underpin the receivable structure.',
-  },
-  {
-    emoji: '⛏️',
-    badge: 'Active',
-    heading: 'Minerals & Mining',
-    body: 'Commodity procurement and supply chain financing for extractive sector contractors in Nigeria, Namibia, South Africa, and the DRC. Off-take agreements with tier-one buyers.',
   },
 ];
 
@@ -57,7 +51,7 @@ function CapitalSectors() {
             ease: EASE,
           }}
         >
-          Four sectors.
+          Three sectors.
           <br />
           <span className={styles.headingAccent}>
             One structural advantage.

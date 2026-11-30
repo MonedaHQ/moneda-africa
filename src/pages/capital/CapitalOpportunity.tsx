@@ -19,7 +19,7 @@ const metrics = [
   },
   {
     value: '30+',
-    desc: 'Active transactions in 2025 across energy, agriculture, and minerals',
+    desc: 'Active transactions in 2025 across energy, minerals, and construction & critical infrastructure',
   },
 ];
 

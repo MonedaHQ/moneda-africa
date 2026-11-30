@@ -97,7 +97,8 @@ function CapitalHero() {
             the Financial Services Commission (FSC) of the Republic of
             Mauritius, and audited by EY. The platform supports private-credit
             exposure to Africa&apos;s real economy through confirmed contracts
-            across energy, agriculture, infrastructure, and minerals. Senior
+            across energy, minerals, and construction &amp; critical
+            infrastructure. Senior
             secured. Asset-backed. Operationally co-executed.
           </p>
         </motion.div>

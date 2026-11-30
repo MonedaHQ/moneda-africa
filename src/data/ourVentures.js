@@ -73,7 +73,7 @@ export const riskVentures = [
 
     company: 'Moneda Investment Limited',
     paragraph:
-      'Moneda Investment Limited provides technical expertise, and risk analysis to contractors operating across Africa’s energy, mining, minerals and agriculture sectors. We support project execution—from procurement to maintenance—by reducing exposure, stabilizing delivery timelines, and enhance operational efficiency. Our approach ensures that real-sector projects are not just viable—but resilient, bankable, and growth-driven.',
+      'Moneda Investment Limited provides technical expertise, and risk analysis to contractors operating across Africa’s energy, minerals, and construction &amp; critical infrastructure sectors. We support project execution—from procurement to maintenance—by reducing exposure, stabilizing delivery timelines, and enhance operational efficiency. Our approach ensures that real-sector projects are not just viable—but resilient, bankable, and growth-driven.',
     link: null,
   },
 ];
@@ -127,7 +127,7 @@ const oldContent = [
 
     company: 'Moneda Investment Limited',
     paragraph:
-      "We drive Africa's growth by investing in the energy value chain, renewable deployment, and solid minerals through strategic investments. Our company offers technical and financial support to contractors supplying commodities in energy and extractive industries, leveraging strong partnerships with major industry players to secure competitive pricing. <br/><br/>We provide financing for contractors in project construction, operations, and maintenance, supporting them through every phase to optimize resources and achieve outstanding results efficiently. Additionally, we deliver funding and supply chain management solutions for contractors with purchase orders from energy companies, empowering them to meet project demands seamlessly.Africa",
+      "We drive Africa's growth by investing across energy, minerals, and construction &amp; critical infrastructure through strategic investments. Our company offers technical and financial support to contractors supplying commodities in energy and extractive industries, leveraging strong partnerships with major industry players to secure competitive pricing. <br/><br/>We provide financing for contractors in project construction, operations, and maintenance, supporting them through every phase to optimize resources and achieve outstanding results efficiently. Additionally, we deliver funding and supply chain management solutions for contractors with purchase orders from energy companies, empowering them to meet project demands seamlessly.",
     link: 'https://www.monedainvest.com/',
   },
   {
@@ -141,7 +141,7 @@ const oldContent = [
 
     company: 'Moneda Capital',
     paragraph:
-      "<strong>Connecting capital with opportunity</strong><br/><br/>Moneda Capital specializes in the complex and dynamic energy and commodities markets. Fund-management activity is conducted through Moneda Capital Management Limited (MCML), the Mauritian entity licensed by the Financial Services Commission (FSC) of the Republic of Mauritius. Moneda's market expertise and risk-management framework support disciplined trading, structuring, and advisory execution for clients and partners.",
+      "<strong>Connecting capital with opportunity</strong><br/><br/>Moneda Capital specializes in three complex and dynamic sectors: energy, minerals, and construction &amp; critical infrastructure. Fund-management activity is conducted through Moneda Capital Management Limited (MCML), the Mauritian entity licensed by the Financial Services Commission (FSC) of the Republic of Mauritius. Moneda's market expertise and risk-management framework support disciplined trading, structuring, and advisory execution for clients and partners.",
     link: null,
   },
 ];

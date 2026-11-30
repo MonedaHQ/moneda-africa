@@ -19,7 +19,7 @@ function VenturesPage() {
     <>
       <MetaTags
         title="Our Ventures - Moneda | Bridging Africa's Credit Gap"
-        description="At Moneda, we leverage our deep-rooted expertise in the finance and commodities markets to identify and capitalize on emerging opportunities. We empower our clients to enter new markets confidently by navigating complexities and maximizing returns while minimizing risk."
+        description="At Moneda, we leverage our deep-rooted expertise in finance across energy, minerals, and construction & critical infrastructure to identify and capitalize on emerging opportunities. We empower our clients to enter new markets confidently by navigating complexities and maximizing returns while minimizing risk."
       />
       <Navigation />
       <MobileNavigationHeader />

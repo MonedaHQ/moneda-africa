@@ -16,7 +16,7 @@ const doubleSectionData = [
     },
     heading: 'Transforming Africa’s Future',
     paragraph:
-      'Moneda has been at the forefront of reshaping <strong>Africa’s credit landscape</strong>, pioneering <strong>alternative credit</strong> solutions for <strong>critical SMEs</strong> across agriculture, energy, mining, and infrastructure. What began as a mission to close financing gaps with <strong>African alternative credit</strong> and execution expertise</strong> has evolved into a dynamic force for empowerment, sustainable growth, and continental transformation. Our journey has been transformative not only for the businesses we support but also for the wider African economy.',
+      'Moneda has been at the forefront of reshaping <strong>Africa’s credit landscape</strong>, pioneering <strong>alternative credit</strong> solutions for <strong>critical SMEs</strong> across energy, minerals, and construction &amp; critical infrastructure. What began as a mission to close financing gaps with <strong>African alternative credit</strong> and execution expertise</strong> has evolved into a dynamic force for empowerment, sustainable growth, and continental transformation. Our journey has been transformative not only for the businesses we support but also for the wider African economy.',
     contentFirst: false,
   },
   {

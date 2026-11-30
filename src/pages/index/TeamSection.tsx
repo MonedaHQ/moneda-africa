@@ -54,10 +54,10 @@ function TeamComponent() {
           animate={inView ? 'animate' : 'initial'}
         >
           Since our inception in 2015, Moneda has rapidly established itself as
-          a global leader in the energy and commodities markets. Operating at
-          the forefront of the energy sector, we have amassed unparalleled
-          expertise across a diverse range of physical and financial
-          commodities.
+          a leader across three sectors: energy, minerals, and construction
+          &amp; critical infrastructure. Operating at the forefront of these
+          sectors, we have amassed unparalleled expertise across a diverse
+          range of physical and financial commodities.
           <br />
           <br />
           This deep-rooted knowledge empowers us to deliver exceptional value to
